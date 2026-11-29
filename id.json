@@ -112,5 +112,11 @@
     "name": "Ten Sports",
     "type": "iframe",
     "iframeSrc": "https://dillzylinks16.pages.dev/?id=All"
+  },
+  {
+    "id": "Eurosports",
+    "name": "Euro Sports",
+    "type": "iframe",
+    "iframeSrc": "https://dillzylinks16.pages.dev/?id=Eurosports"
   }
 ]
