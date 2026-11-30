@@ -124,5 +124,11 @@
     "name": "SSK",
     "type": "iframe",
     "iframeSrc": "https://dillzylinks.pages.dev/?id=SSK"
+  },
+  {
+    "id": "E1HD",
+    "name": "E1 HD",
+    "type": "iframe",
+    "iframeSrc": "https://dillzylinks.pages.dev/?id=E1HD"
   }
 ]
