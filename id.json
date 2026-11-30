@@ -118,5 +118,11 @@
     "name": "Euro Sports",
     "type": "iframe",
     "iframeSrc": "https://dillzylinks16.pages.dev/?id=Eurosports"
+  },
+  {
+    "id": "SSK",
+    "name": "SSK",
+    "type": "iframe",
+    "iframeSrc": "https://dillzylinks.pages.dev/?id=SSK"
   }
 ]
