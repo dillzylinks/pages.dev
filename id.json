@@ -130,5 +130,11 @@
     "name": "E1 HD",
     "type": "iframe",
     "iframeSrc": "https://dillzylinks.pages.dev/?id=E1HD"
+  },
+  {
+    "id": "TNT2",
+    "name": "TNT Sports 2 UK",
+    "type": "iframe",
+    "iframeSrc": "https://dillzylink.pages.dev/?id=TNT2UK"
   }
 ]
