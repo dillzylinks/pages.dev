@@ -136,5 +136,17 @@
     "name": "TNT Sports 2 UK",
     "type": "iframe",
     "iframeSrc": "https://dillzylink.pages.dev/?id=TNT2UK"
+  },
+  {
+    "id": "banvsa",
+    "name": "",
+    "type": "iframe",
+    "iframeSrc": ""
+  },
+  {
+    "id": "Asports",
+    "name": "",
+    "type": "iframe",
+    "iframeSrc": ""
   }
 ]
