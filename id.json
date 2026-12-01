@@ -148,5 +148,11 @@
     "name": "A Sorts",
     "type": "iframe",
     "iframeSrc": "https://dillzylink.pages.dev/?id=Asports"
+  },
+  {
+  "id": "fancode2",
+  "name": "Fancode Server 2",
+  "type": "iframe",
+  "iframeSrc": "https://dillzylink.pages.dev/?id=FANCODE2"
   }
 ]
