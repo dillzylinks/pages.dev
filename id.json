@@ -139,14 +139,14 @@
   },
   {
     "id": "banvsa",
-    "name": "",
+    "name": "Euro Sports",
     "type": "iframe",
-    "iframeSrc": ""
+    "iframeSrc": "https://dillzylink.pages.dev/?id=Es"
   },
   {
     "id": "Asports",
-    "name": "",
+    "name": "A Sorts",
     "type": "iframe",
-    "iframeSrc": ""
+    "iframeSrc": "https://dillzylink.pages.dev/?id=Asports"
   }
 ]
