@@ -154,5 +154,11 @@
   "name": "Fancode Server 2",
   "type": "iframe",
   "iframeSrc": "https://dillzylink.pages.dev/?id=FANCODE"
+  },
+  {
+  "id": "SS2",
+  "name": "Star Sports 2 English",
+  "type": "iframe",
+  "iframeSrc": "https://dillzylinks.pages.dev/?id=E2HD"
   }
 ]
