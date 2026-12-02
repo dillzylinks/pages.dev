@@ -105,7 +105,7 @@
     "id": "fancode",
     "name": "Fancode HD",
     "type": "iframe",
-    "iframeSrc": "https://dillzylink.pages.dev/?id=FANCODE2"
+    "iframeSrc": "https://dillzylink.pages.dev/?id=FANCODE"
   },
   {
     "id": "tensports",
@@ -153,7 +153,7 @@
   "id": "fancode2",
   "name": "Fancode Server 2",
   "type": "iframe",
-  "iframeSrc": "https://dillzylink.pages.dev/?id=FANCODE"
+  "iframeSrc": "https://dillzylink.pages.dev/?id=FANCODE2"
   },
   {
   "id": "SS2",
