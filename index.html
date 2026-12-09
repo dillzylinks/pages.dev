@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Shaka Player CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/shaka-player/4.3.5/shaka-player.compiled.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>𝗗𝗜𝗟𝗟𝗭𝗬 𝗟𝗜𝗡𝗞𝗦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #000;
+        overflow: hidden;
+        width: 100%;
+        height: 100%;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      }
+
+      #main-iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      .telegram-btn {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: linear-gradient(135deg, #1e88e5, #1565c0);
+        padding: 10px 16px;
+        border-radius: 14px;
+        text-decoration: none;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+      }
+
+      .telegram-icon {
+        width: 34px;
+        height: 34px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid #fff;
+      }
+
+      .telegram-icon svg {
+        width: 18px;
+        height: 18px;
+        fill: #fff;
+      }
+
+      #tgOverlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(5, 8, 17, 0.84);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 999999;
+        padding: 20px;
+      }
+      #tgOverlay.show {
+        display: flex;
+        animation: fadeInPopup 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+      }
+      @keyframes fadeInPopup {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+
+      #tgCard {
+        width: 100%;
+        max-width: 380px;
+        background: linear-gradient(160deg, #131B2E, #0B0F1A);
+        border: 1px solid rgba(56, 189, 248, 0.25);
+        border-radius: 22px;
+        padding: 30px 24px 24px;
+        box-shadow: 0 32px 64px rgba(0, 0, 0, 0.85), 0 0 45px rgba(37, 99, 235, 0.16);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        animation: popupScale 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+      }
+      @keyframes popupScale {
+        from { transform: scale(0.95) translateY(10px); opacity: 0; }
+        to { transform: scale(1) translateY(0); opacity: 1; }
+      }
+      #tgCard::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle at 30% 20%, rgba(56, 189, 248, 0.1), transparent 60%);
+        pointer-events: none;
+      }
+
+      #tgIcon {
+        width: 52px;
+        height: 52px;
+        margin: 0 auto 14px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #2563EB, #0EA5E9);
+        box-shadow: 0 0 28px rgba(14, 165, 233, 0.38);
+        position: relative;
+        z-index: 1;
+      }
+      #tgIcon svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      #tgCard h2 {
+        margin: 0 0 8px;
+        font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+        font-weight: 700;
+        color: #F8FAFC;
+        font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+        position: relative;
+        z-index: 1;
+        letter-spacing: -0.01em;
+      }
+
+      #tgCard p {
+        margin: 0 0 22px;
+        color: #94A3B8;
+        font-size: 0.9rem;
+        line-height: 1.55;
+        position: relative;
+        z-index: 1;
+      }
+
+      .tgBtns {
+        display: flex;
+        gap: 10px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .tgBtn {
+        flex: 1;
+        height: 44px;
+        border-radius: 40px;
+        font-weight: 600;
+        font-size: 0.88rem;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        border: none;
+        font-family: 'Inter', system-ui, sans-serif;
+        letter-spacing: 0.01em;
+      }
+
+      #joinNow {
+        background: linear-gradient(135deg, #2563EB, #0EA5E9);
+        color: #FFFFFF;
+        box-shadow: 0 6px 20px rgba(37, 99, 235, 0.38);
+      }
+      #joinNow:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 8px 26px rgba(14, 165, 233, 0.5);
+      }
+
+      #joinedBtn {
+        background: rgba(255, 255, 255, 0.06);
+        color: #CBD5E1;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      #joinedBtn:hover {
+        background: rgba(255, 255, 255, 0.12);
+        color: #FFFFFF;
+      }
+
+      @media (max-width: 480px) {
+        #tgCard { padding: 24px 18px 20px; border-radius: 18px; }
+        #tgIcon { width: 46px; height: 46px; }
+        #tgIcon svg { width: 22px; height: 22px; }
+        #tgCard h2 { font-size: 1.15rem; }
+        #tgCard p { font-size: 0.84rem; margin-bottom: 18px; }
+        .tgBtn { height: 40px; font-size: 0.82rem; }
+      }
+
+      .error-msg {
+        color: white;
+        text-align: center;
+        font-family: sans-serif;
+        margin-top: 20px;
+        position: absolute;
+        width: 100%;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Telegram Floating Button -->
+    <a class="telegram-btn" href="https://t.me/+GVzLKNGz_OZlNmU1" target="_blank">
+      <div class="telegram-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M9.993 15.674l-.398 5.604c.57 0 .817-.245 1.113-.54l2.67-2.557 5.53 4.047c1.014.558 1.734.264 1.987-.939l3.6-16.86.001-.001c.3-1.4-.506-1.95-1.496-1.58L1.27 9.64c-1.37.53-1.35 1.29-.233 1.64l5.68 1.77L19.29 5.73c.59-.39 1.13-.175.69.215"></path>
+        </svg>
+      </div>
+      <span>Join @Dillzylinks</span>
+    </a>
+
+    <div id="tgOverlay">
+      <div id="tgCard">
+        <div id="tgIcon">
+          <svg viewBox="0 0 24 24" fill="white" aria-hidden="true">
+            <path d="M23.05 2.1L19.6 21.3c-.26 1.15-.94 1.43-1.9.9l-5.26-3.88-2.54 2.45c-.28.28-.52.52-1.06.52l.38-5.4L19.9 5.8c.46-.4-.1-.63-.72-.23L7.5 13.03l-5.24-1.64c-1.14-.36-1.16-1.14.24-1.68L21.6.9c.95-.36 1.78.23 1.45 1.2z"></path>
+          </svg>
+        </div>
+        <h2>ᴅɪʟʟᴢʏ ʟɪɴᴋꜱ</h2>
+        <p>Get instant match links &amp; live stream updates directly on Telegram.</p>
+        <div class="tgBtns">
+          <button class="tgBtn" id="joinedBtn" type="button">Already Joined</button>
+          <button class="tgBtn" id="joinNow" type="button">Join Now</button>
+        </div>
+      </div>
+    </div>
+
+    <iframe id="main-iframe" allowfullscreen="" allow="encrypted-media; fullscreen; autoplay"></iframe>
+
+    <script>
+      const TG_LINK = "https://t.me/+GVzLKNGz_OZlNmU1";
+
+      const TG = (function(){
+        const overlay = document.getElementById("tgOverlay");
+
+        function isOpen(){ return overlay.classList.contains("show"); }
+        function open(){ overlay.classList.add("show"); }
+        function close(){ overlay.classList.remove("show"); }
+        function markSeen(){ try{ sessionStorage.setItem("tg_popup_seen", "1"); }catch(_){} }
+        function wasSeen(){ try{ return sessionStorage.getItem("tg_popup_seen") === "1"; }catch(_){ return false; } }
+
+        document.getElementById("joinNow").addEventListener("click", () => {
+          window.open(TG_LINK, "_blank", "noopener");
+          markSeen();
+          close();
+        });
+        document.getElementById("joinedBtn").addEventListener("click", () => {
+          markSeen();
+          close();
+        });
+        overlay.addEventListener("click", (e) => {
+          if(e.target === overlay){ markSeen(); close(); }
+        });
+        document.addEventListener("keydown", (e) => {
+          if(e.key === "Escape" && isOpen()){ markSeen(); close(); }
+        });
+
+        return { open, close, isOpen, markSeen, wasSeen };
+      })();
+
+      window.addEventListener('DOMContentLoaded', () => {
+
+        if (!TG.wasSeen()) {
+          setTimeout(() => {
+            if (!TG.isOpen()) TG.open();
+          }, 1500);
+        }
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const id = urlParams.get('id');
+        const iframe = document.getElementById('main-iframe');
+
+        if (id) {
+          fetch('id.json')
+            .then(res => res.json())
+            .then(data => {
+              const targetData = Array.isArray(data) ? data.find(item => item.id === id) : (data.iframes ? data.iframes.find(item => item.id === id) : null);
+              if (targetData && targetData.iframeSrc) {
+                iframe.src = targetData.iframeSrc;
+
+                if (targetData.hit) {
+                  fetch(targetData.hit).catch(() => {});
+                }
+              } else {
+                showError("Stream not found");
+              }
+            })
+            .catch(() => {
+              showError("Error loading data");
+            });
+        } else {
+          showError("No ID provided");
+        }
+
+        function showError(msg) {
+          const h2 = document.createElement('h2');
+          h2.className = 'error-msg';
+          h2.innerText = msg;
+          document.body.appendChild(h2);
+          iframe.style.display = 'none';
+          const badge = document.querySelector('.telegram-btn');
+          if (badge) badge.style.display = 'none';
+        }
+      });
+    </script>
+  </body>
+</html>
