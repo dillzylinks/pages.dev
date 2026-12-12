@@ -141,7 +141,7 @@
   "id": "Sky3",
   "name": "Sky Sports Nz 3",
   "type": "iframe",
-  "iframesrc": "https://dillzylink.pages.dev/?id=prime"
+  "iframeSrc": "https://dillzylink.pages.dev/?id=prime"
   },
   {
     "id": "Asports",
