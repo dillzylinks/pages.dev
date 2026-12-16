@@ -126,12 +126,6 @@
     "iframeSrc": "https://dillzylinks.pages.dev/?id=SSK"
   },
   {
-    "id": "E1HD",
-    "name": "E1 HD",
-    "type": "iframe",
-    "iframeSrc": "https://dillzylinks.pages.dev/?id=E1HD"
-  },
-  {
     "id": "TNT2",
     "name": "TNT Sports 2 UK",
     "type": "iframe",
@@ -155,10 +149,4 @@
   "type": "iframe",
   "iframeSrc": "https://dillzylink.pages.dev/?id=Fancode"
   },
-  {
-  "id": "SS1",
-  "name": "Star Sports 1 English",
-  "type": "iframe",
-  "iframeSrc": "https://dillzylinks.pages.dev/?id=E1HD"
-  }
 ]
