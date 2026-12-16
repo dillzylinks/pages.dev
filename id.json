@@ -66,6 +66,30 @@
     "iframeSrc": "https://dillzylinks.pages.dev/?id=E1HD"
   },
   {
+    "id": "Hindi2",
+    "name": "Star Sports 1",
+    "type": "iframe",
+    "iframeSrc": ""
+  },
+  {
+    "id": "Tamil2",
+    "name": "Star Sports 1",
+    "type": "iframe",
+    "iframeSrc": ""
+  },
+  {
+    "id": "Telegu2",
+    "name": "Star Sports 1",
+    "type": "iframe",
+    "iframeSrc": ""
+  },
+  {
+    "id": "Kan2",
+    "name": "Star Sports 1",
+    "type": "iframe",
+    "iframeSrc": ""
+  },
+  {
     "id": "Starzplay",
     "name": "Starzplay - Full HD Coverage",
     "type": "iframe",
