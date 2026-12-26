@@ -1,0 +1,195 @@
+{
+  "HeaderInfo": {
+    "LastUpdate": "03:02 PM 26-12-2026",
+    "Telegram": "https://t.me/+GVzLKNGz_OZlNmU1",
+    "Owner": "Nihal"
+  },
+  "Channels": [
+    {
+      "id": "Hindi",
+      "name": "Hindi - Every Ball Covered",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=H1HD"
+    },
+    {
+      "id": "English",
+      "name": "English - Full HD Coverage",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=E1HD"
+    },
+    {
+      "id": "Tamil",
+      "name": "Tamil - Live In Tamil, Enjoy Your Language",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=TL1HD"
+    },
+    {
+      "id": "Telugu",
+      "name": "Telugu - Live In Telugu, Feel The Match",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=TU1HD"
+    },
+    {
+      "id": "Kannada",
+      "name": "Kannada commentary",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=KA1SD"
+    },
+    {
+      "id": "SP",
+      "name": "STARZ PLAY 2",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylink.pages.dev/?id=Sp2"
+    },
+    {
+      "id": "Willow",
+      "name": "Willow by cricbuzz 2",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=Willow"
+    },
+    {
+      "id": "Willow2",
+      "name": "Willow by cricbuzz 3",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=Sp"
+    },
+    {
+      "id": "Tnt",
+      "name": "TNT Sports",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=tntsports"
+    },
+    {
+      "id": "Ios",
+      "name": "Sony Sports Network 1",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=ten3hd"
+    },
+    {
+      "id": "Willowsports",
+      "name": "Willow Sports Australia",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=WS"
+    },
+    {
+      "id": "English2",
+      "name": "English - Full HD Coverage",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=E2HD"
+    },
+    {
+      "id": "Hindi2",
+      "name": "Star Sports 1",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=STEN3"
+    },
+    {
+      "id": "Tamil2",
+      "name": "Star Sports 1",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=TL1HD"
+    },
+    {
+      "id": "Telegu2",
+      "name": "Star Sports 1",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=TU1HD"
+    },
+    {
+      "id": "Kan2",
+      "name": "Star Sports 1",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=KA1SD"
+    },
+    {
+      "id": "Euro",
+      "name": "Starzplay - Full HD Coverage",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylink.pages.dev/?id=Euro"
+    },
+    {
+      "id": "Ios2",
+      "name": "Sony Sports Network 3",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=ten1hd"
+    },
+    {
+      "id": "fox1",
+      "name": "Fox sports 501",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylink.pages.dev/?id=fox"
+    },
+    {
+      "id": "U8Hindi",
+      "name": "Unite Sports Hindi",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=hindi2"
+    },
+    {
+      "id": "Zeezest",
+      "name": "Zee Zest ILT 20 English Coverage",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=eng2"
+    },
+    {
+      "id": "Ptvsports",
+      "name": "PTV Sports Pakistan",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=Ptvsports"
+    },
+    {
+      "id": "As",
+      "name": "Action Sport Nepal",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=Actionsports"
+    },
+    {
+      "id": "Fancode",
+      "name": "Fancode HD",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylink.pages.dev/?id=Fancode"
+    },
+    {
+      "id": "tensports",
+      "name": "Ten Sports",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=All"
+    },
+    {
+      "id": "Eurosports",
+      "name": "Euro Sports",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=Eurosports"
+    },
+    {
+      "id": "SSK",
+      "name": "SSK",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks.pages.dev/?id=SSK"
+    },
+    {
+      "id": "TNT2",
+      "name": "TNT Sports 2 UK",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylink.pages.dev/?id=TNT2UK"
+    },
+    {
+      "id": "Sky1",
+      "name": "Sky Sports",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=Sky"
+    },
+    {
+      "id": "Asports",
+      "name": "A Sorts",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylinks16.pages.dev/?id=As"
+    },
+    {
+      "id": "Fancode2",
+      "name": "Fancode Server 2",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylink.pages.dev/?id=Fancode"
+    }
+  ]
+}
