@@ -243,7 +243,7 @@
     <iframe id="main-iframe" allowfullscreen="" allow="encrypted-media; fullscreen; autoplay"></iframe>
 
     <script>
-      const TG_LINK = "https://t.me/+GVzLKNGz_OZlNmU1";
+      let TG_LINK = "https://t.me/+GVzLKNGz_OZlNmU1";
 
       const TG = (function(){
         const overlay = document.getElementById("tgOverlay");
@@ -289,7 +289,17 @@
           fetch('id.json')
             .then(res => res.json())
             .then(data => {
-              const targetData = Array.isArray(data) ? data.find(item => item.id === id) : (data.iframes ? data.iframes.find(item => item.id === id) : null);
+              if (data && data.HeaderInfo && data.HeaderInfo.Telegram) {
+                TG_LINK = data.HeaderInfo.Telegram;
+                const badge = document.querySelector('.telegram-btn');
+                if (badge) badge.href = TG_LINK;
+              }
+
+              const channels = Array.isArray(data)
+                ? data
+                : (Array.isArray(data.Channels) ? data.Channels : (Array.isArray(data.iframes) ? data.iframes : []));
+
+              const targetData = channels.find(item => item.id === id);
               if (targetData && targetData.iframeSrc) {
                 iframe.src = targetData.iframeSrc;
 
