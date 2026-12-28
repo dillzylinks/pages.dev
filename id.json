@@ -1,6 +1,6 @@
 {
   "HeaderInfo": {
-    "LastUpdate": "05:50 AM 27-12-2026",
+    "LastUpdate": "01:45:12 PM IST,28-12-2026",
     "Telegram": "https://t.me/+GVzLKNGz_OZlNmU1",
     "Owner": "Xavierxd"
   },
@@ -118,6 +118,12 @@
       "name": "Fox sports 501",
       "type": "iframe",
       "iframeSrc": "https://dillzylink.pages.dev/?id=fox"
+    },
+    {
+      "id": "fox5",
+      "name": "Fox Sports 505",
+      "type": "iframe",
+      "iframeSrc": "https://dillzylink.pages.dev/?id=fox5"
     },
     {
       "id": "U8Hindi",
